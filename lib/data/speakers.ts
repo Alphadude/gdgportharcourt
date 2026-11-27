@@ -65,7 +65,7 @@ export const speakers: Speaker[] = [
     twitter: "https://x.com/CedarDaniel2",
     linkedin: "https://www.linkedin.com/in/cedar-daniel-7148851bb",
     tags: ["AI / ML", "Cloud", "DevOps"],
-    day: 2,
+    day: 4,
   },
   {
     id: "samuel-amakiri",
@@ -77,7 +77,7 @@ export const speakers: Speaker[] = [
     twitter: "https://x.com/randrul",
     linkedin: "https://www.linkedin.com/in/samuel-amakiri-1465b41a1/",
     tags: ["AI / ML", "Mobile", "Startup"],
-    day: 2,
+    day: 4,
   },
   {
     id: "chiehiura-nze",
@@ -89,7 +89,7 @@ export const speakers: Speaker[] = [
     twitter: "https://x.com/designechi",
     linkedin: "https://www.linkedin.com/in/chiehiurabasil/",
     tags: ["Design", "Startup", "General"],
-    day: 1,
+    day: 4,
   },
   {
     id: "funke-olasupo",
@@ -101,7 +101,7 @@ export const speakers: Speaker[] = [
     twitter: "https://x.com/OlasupoFunke",
     linkedin: "https://www.linkedin.com/in/olasupofunke",
     tags: ["Open Source", "Web", "General"],
-    day: 3,
+    day: 4,
   },
   {
     id: "saheed-adewumi",
@@ -113,7 +113,7 @@ export const speakers: Speaker[] = [
     twitter: "https://x.com/AdewumiSaheedA2",
     linkedin: "https://www.linkedin.com/in/saheed-adewumi-015489159/",
     tags: ["Cloud", "AI / ML", "DevOps"],
-    day: 2,
+    day: 4,
   },
   {
     id: "austine-amah",

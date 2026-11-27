@@ -38,6 +38,14 @@ export type Track =
   | "Security"
   | "Open Source"
   | "Startup"
+  | "Design"
+  | "Community"
+  | "Product Demo"
+  | "Product Review"
+  | "Leadership"
+  | "Keynote"
+  | "Breakout Tracks"
+  | "Panel"
   | "General";
 
 export type SessionType = "talk" | "workshop" | "keynote" | "panel" | "break";
