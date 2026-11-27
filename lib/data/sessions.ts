@@ -305,13 +305,13 @@ export const sessions: Session[] = [
   {
     id: "df-24-panel-session",
     title: "Panel Session (4 Panelists)",
-    description: "High-level panel discussion: Scaling Scalable Tech Ventures, Regional Engineering Ecosystems, and AI Innovations in South-South Nigeria.",
+    description: "High-level panel discussion with Ayaosi Godfrey, Kira, Philip Chidera, and Sophia Nei exploring startup scaling, developer communities, and AI innovations in South-South Nigeria.",
     startTime: "2:17 PM",
     endTime: "2:47 PM",
     day: 4,
     track: "Panel",
     room: "Main Stage",
-    speakerIds: ["sodiq-akinjobi", "ayaosi-godfrey", "funke-olasupo", "shadrack-inusah"],
+    speakerIds: ["ayaosi-godfrey", "kira", "philip-chidera", "sophia-nei"],
     type: "panel",
   },
   {
