@@ -137,7 +137,7 @@ export const sessions: Session[] = [
   {
     id: "df-10-funke-olasupo",
     title: "Funke Olasupo",
-    description: "Navigating Growth, Scaling Cross-Functional Engineering Teams, and Sustaining High-Velocity Execution in Emerging Markets.",
+    description: "In the AI Era, Code Is Cheap. Reputation Isn’t.",
     startTime: "10:56 AM",
     endTime: "11:16 AM",
     day: 4,
