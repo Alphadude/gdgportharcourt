@@ -256,7 +256,7 @@ export const sessions: Session[] = [
   },
   {
     id: "df-20-ihunanyachi-thompson",
-    title: "Ihunayachi Thompson",
+    title: "Ihunanyachi Thompson",
     description: "Scaling High-Growth Tech Ventures & Digital Engines: Engineering media platforms, automated distribution, and community-led adoption.",
     startTime: "1:17 PM",
     endTime: "1:37 PM",
