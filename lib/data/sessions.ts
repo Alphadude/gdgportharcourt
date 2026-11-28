@@ -233,7 +233,7 @@ export const sessions: Session[] = [
   {
     id: "df-18-breakout-sessions",
     title: "Breakout Session (4 Speakers)",
-    description: "4 simultaneous deep-dive technical sessions across specialized breakout rooms:\n• Cedar Daniel — Scalable APIs & Vector Search\n• Paul Jeremiah — Building & Monetizing Solo Mobile Apps\n• Caleb Duff — Deploying Microservices with Antigravity & Cloud Run\n• Saheed Adewumi — Cloud Solutions & Cloud-Native Architectures",
+    description: "4 simultaneous deep-dive technical sessions across specialized breakout rooms:\n• Cedar Daniel — Scalable APIs & Vector Search\n• Paul Jeremiah — Building & Monetizing Solo Mobile Apps\n• Caleb Duff — Deploying Microservices with Antigravity & Cloud Run\n• Saheed Adewumi — Build and Deploy an Agentic Ads Creator with ADK, MCP and Cloud Run",
     startTime: "12:27 PM",
     endTime: "1:12 PM",
     day: 4,
